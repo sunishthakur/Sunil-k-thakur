@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sunil K Thakur – Resume</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+    :root {
+      --accent: #8a1538;
+      --text: #1f2937;
+      --sub: #4b5563;
+      --muted: #9ca3af;
+      --rule: #e5e7eb;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--text);
+      background: #fff;
+    }
+
+    .page { max-width: 960px; margin: 40px auto; padding: 0 24px; }
+
+    header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .name {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--accent);
+    }
+    .contact {
+      font-size: 13.5px;
+      color: var(--sub);
+      margin-top: 6px;
+    }
+    .contact a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .tagline {
+      font-weight: 600;
+      color: var(--text);
+      margin-top: 8px;
+    }
+
+    .rule {
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent), transparent);
+      border: 0;
+      margin: 24px 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      gap: 28px;
+    }
+
+    h3 {
+      margin: 20px 0 10px;
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      text-transform: uppercase;
+    }
+    h4 {
+      margin: 0 0 4px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #111;
+    }
+    .sub { color: var(--sub); font-size: 14px; }
+
+    .chipgroup {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .chip {
+      border: 1px solid var(--rule);
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      background: #fafafa;
+    }
+
+    ul { list-style: none; margin-top: 6px; }
+    li {
+      padding-left: 16px;
+      position: relative;
+      margin: 6px 0;
+    }
+    li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+
+    .item { margin-bottom: 16px; }
+    .role {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+    .role .when {
+      font-size: 13px;
+      color: var(--sub);
+      white-space: nowrap;
+    }
+
+    .edu-logo {
+      height: 28px;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+
+    footer {
+      margin-top: 20px;
+      color: var(--sub);
+      font-style: italic;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    @media (max-width: 820px) {
+      .grid { grid-template-columns: 1fr; }
+      .role { flex-direction: column; gap: 2px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="name">SUNIL K THAKUR</div>
+      <div class="contact">
+        📞 +91-9205928652 | 📧 <a href="mailto:sunishthakur@gmail.com">sunishthakur@gmail.com</a> | 
+        🌐 <a href="https://www.linkedin.com/in/sunishthakur" target="_blank">LinkedIn</a> | 📍 Noida, India
+      </div>
+      <div class="tagline">
+        Media Operations & Management Specialist • Zero-downtime broadcast delivery • Workflow Optimization • Cross-functional Leadership
+      </div>
+    </header>
+
+    <hr class="rule"/>
+
+    <div class="grid">
+      <!-- LEFT COLUMN -->
+      <section>
+        <h3>Core Skills</h3>
+        <div class="chipgroup">
+          <span class="chip">Broadcast Operations Management</span>
+          <span class="chip">Workflow Automation</span>
+          <span class="chip">Zero-Downtime Playout</span>
+          <span class="chip">Team Leadership</span>
+          <span class="chip">Troubleshooting</span>
+          <span class="chip">Crisis Management</span>
+          <span class="chip">Cross-Dept Coordination</span>
+          <span class="chip">Quality & Compliance</span>
+        </div>
+
+        <h3>Technical Skills</h3>
+        <ul>
+          <li><b>Broadcast Systems:</b> IP/SDI, vMix, NDI, SRT, RTMP, MOS</li>
+          <li><b>Codecs & Standards:</b> H.264, H.265/HEVC, JPEG2000</li>
+          <li><b>Playout & Ingest:</b> Aveco, Fork</li>
+          <li><b>NRCS:</b> Octopus, iNews</li>
+          <li><b>MAM:</b> Incite</li>
+          <li><b>IT:</b> MS Office, Google Workspace</li>
+          <li><b>Automation/Dev:</b> Docker, Node.js, N8N, AI tools (ChatGPT)</li>
+        </ul>
+
+        <h3>Education</h3>
+        <div class="item">
+          <h4>
+                       Post Graduate Diploma in Geo-Informatics
+          </h4>
+          <div class="sub">Jamia Millia Islamia, New Delhi</div>
+        </div>
+        <div class="item">
+          <h4>B.Sc. in Information Technology</h4>
+          <div class="sub">Sikkim Manipal Institute of Technology (SMIT)</div>
+        </div>
+
+        <h3>Achievements</h3>
+        <ul>
+          <li>Reduced operational errors to near zero across multiple broadcast setups.</li>
+          <li>Led seamless migrations with <b>zero on-air downtime</b>.</li>
+          <li>Designed workflow improvements that increased channel uptime and efficiency.</li>
+        </ul>
+
+        <h3>Training & Certifications</h3>
+        <ul>
+          <li>Red Hat Certified – Linux Administration & Server Management</li>
+          <li>Microsoft Windows Server Administration</li>
+          <li>VMware Certified Professional</li>
+          <li>NDI Technology – IP Video Workflows</li>
+          <li>VizRT – Broadcast Graphics & Automation</li>
+          <li>AWS Certified – Cloud Solutions Architect</li>
+          <li>AWS Media Services – Live & On-Demand Workflows</li>
+        </ul>
+
+        <h3>Hobbies & Interests</h3>
+        <ul>
+          <li>Traveling and exploring new destinations</li>
+          <li>Creating technology-focused videos and articles</li>
+          <li>Researching emerging IT & media technologies</li>
+        </ul>
+      </section>
+
+      <!-- RIGHT COLUMN -->
+      <section>
+        <h3>Career Objective</h3>
+        <p>Media Operations &amp; Management Specialist with over a decade of experience in the media &amp; entertainment industry. Proven expertise in streamlining workflows, solving operational challenges, and delivering zero-downtime broadcasts. Adept at deploying innovative solutions, leading cross-functional teams, and optimizing resources for maximum efficiency. Seeking a management-level role in media operations to leverage operational excellence and strategic vision.</p>
+
+        <h3>Professional Experience</h3>
+        <div class="item">
+          <div class="role">
+            <h4>Project Operation Lead — Banking Sector (Client: PNB via Cilnet)</h4>
+            <div class="when">2022 – Present</div>
+          </div>
+          <ul>
+            <li>Lead AEPS transaction operations for <b>PNB, UIDAI, and NPCI</b>.</li>
+            <li>Manage a <b>22-member cross-functional team</b>.</li>
+            <li>Coordinate with bank officials for testing and swift resolution.</li>
+            <li>Optimized workflows to reduce downtime.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="role">
+            <h4>Senior Executive — ABP Network</h4>
+            <div class="when">2021 – 2022</div>
+          </div>
+          <ul>
+            <li>Oversaw broadcast schedules and playout systems.</li>
+            <li>Implemented workflow optimizations reducing errors.</li>
+            <li>Maintained compliance with broadcast standards.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="role">
+            <h4>Sr. Application Support Engineer — Mailing Industry (Client: DRDO)</h4>
+            <div class="when">2019 – 2021</div>
+          </div>
+          <ul>
+            <li>Managed deliverables with zero-error execution.</li>
+            <li>Optimized high-volume mailing operations.</li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="role">
+            <h4>Various Roles — Media &amp; Entertainment Industry</h4>
+            <div class="when">2008 – 2019</div>
+          </div>
+          <ul>
+            <li>Directed broadcast operations including playout, ingest, and live production.</li>
+            <li>Implemented solutions to eliminate downtime.</li>
+            <li>Coordinated editorial and technical teams for smooth operations.</li>
+            <li>Streamlined processes to enhance efficiency.</li>
+          </ul>
+        </div>
+
+        <h3>Closing</h3>
+        <p><em>“Dedicated to operational excellence, continuous learning, and delivering results that make an impact.”</em></p>
+      </section>
+    </div>
+
+    <footer>
+      &copy; 2025 Sunil K Thakur – All Rights Reserved
+    </footer>
+  </div>
+</body>
+</html>
